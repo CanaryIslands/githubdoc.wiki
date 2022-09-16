@@ -2,12 +2,12 @@ git clone https://github.com/btpAbs/test.git    _-->  creare il clone_
 
 **Entrare nel project clone**
                        
-git checkout -b NEW_BRANCH                         -->  crea un nuovo branch        
-git checkout NEW_BRANCH                             -->  entra in branch creato
-git add nome_dei oggetti                         -->  aggiunge gli oggetti
+git checkout -b NEW_BRANCH                         _-->  crea un nuovo branch_        
+git checkout NEW_BRANCH                             _-->  entra in branch creato_
+git add nome_dei oggetti                         _-->  aggiunge gli oggetti_
 git commit -m "commento"
-git push origin NEW_BRANCH                         -->  spostare gli ogetti in new_branch
-git checkout master                                 -->  entrare in branch master
-git pull origin master                             -->  scaricare gli oggetti da master
-git merge NEW_BRANCH                             -->  fare il merge
-git push origin master                             --> spostare gli ogetti in branch master
+git push origin NEW_BRANCH                         _-->  spostare gli ogetti in new_branch_
+git checkout master                                 _-->  entrare in branch master_
+git pull origin master                             _-->  scaricare gli oggetti da master_
+git merge NEW_BRANCH                             _-->  fare il merge_
+git push origin master                             _--> spostare gli ogetti in branch master_
